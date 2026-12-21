@@ -1,0 +1,25 @@
+{
+  "firstChunkDirt": 4,
+  "borderParticles": true,
+  "hudEnabled": true,
+  "eventChance": 0.18,
+  "mysteryChunkChance": 0.12,
+  "ageChunkThresholds": [1, 8, 20, 35, 55],
+  "priceTable": [
+    {"item":"minecraft:dirt", "count":4},
+    {"item":"minecraft:dirt", "count":8},
+    {"item":"minecraft:oak_log", "count":4},
+    {"item":"minecraft:cobblestone", "count":12},
+    {"item":"minecraft:coal", "count":8},
+    {"item":"minecraft:copper_ingot", "count":12},
+    {"item":"minecraft:iron_ingot", "count":8},
+    {"item":"minecraft:gold_ingot", "count":8},
+    {"item":"minecraft:lapis_lazuli", "count":16},
+    {"item":"minecraft:emerald", "count":8},
+    {"item":"minecraft:diamond", "count":4},
+    {"item":"minecraft:quartz", "count":24},
+    {"item":"minecraft:ancient_debris", "count":2},
+    {"item":"minecraft:obsidian", "count":32},
+    {"item":"minecraft:netherite_ingot", "count":1}
+  ]
+}

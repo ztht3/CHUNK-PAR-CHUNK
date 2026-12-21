@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "chunkparchunk",
+  "version": "${version}",
+  "name": "CHUNK PAR CHUNK",
+  "description": "Débloquez le monde chunk par chunk et progressez à travers cinq âges.",
+  "authors": ["ZThT3"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["fr.ztht3.chunkparchunk.ChunkParChunk"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
